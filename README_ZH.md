@@ -62,7 +62,7 @@ MicroPython 资料位于 [`examples/micropython`](examples/micropython/)。
 
 - [产品页](https://www.waveshare.com/esp32-s3-lcd-1.28.htm)
 - [Wiki](https://docs.waveshare.net/ESP32-S3-LCD-1.28/)
-- [硬件资料](https://docs.waveshare.net/ESP32-S3-LCD-1.28/)
+- [原理图（V1.1）](hardware/schematic/ESP32-S3-LCD-1.28-Schematic-V1.1.pdf)
 
 ## 🤝 支持
 
