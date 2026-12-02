@@ -62,7 +62,7 @@ MicroPython resources are kept in [`examples/micropython`](examples/micropython/
 
 - [Product page](https://www.waveshare.com/esp32-s3-lcd-1.28.htm)
 - [Wiki](https://docs.waveshare.net/ESP32-S3-LCD-1.28/)
-- [Hardware documentation](https://docs.waveshare.net/ESP32-S3-LCD-1.28/)
+- [Schematic (V1.1)](hardware/schematic/ESP32-S3-LCD-1.28-Schematic-V1.1.pdf)
 
 ## 🤝 Support
 
